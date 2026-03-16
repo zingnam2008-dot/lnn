@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4712ab",
+                        "secondary": "#8edce6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161121",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<title>Oneyear Smart Dashboard</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative max-w-md mx-auto bg-white dark:bg-background-dark min-h-screen flex flex-col overflow-hidden shadow-2xl">
+<header class="flex items-center justify-between px-6 pt-8 pb-4 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="User profile photo of a young man smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJHQn4N6A-zupYJxRhHsCZXX5TmGnztpvJoYNYP8nA2QP32pU5NmV2HiFf_dw_GXEjz0GvbxhR7XDQ2LWdDhovLcidYd9Mojfidoscnp_j1_b-30jr4nG1hY2ZVt8AOIx-Ht5-cmnJMXazvgTQw-ZfNfrmEo6_VBgCAlmSdWkPKfgMGMVsfdVytzNpeDlEGsCnWCotip7Etrk03y8kfQ7RvdND7vBee9B8nBuhxJxArhMJCl1XsVEl4QSGg7w55RjdLdhI6LmniKk"/>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Good morning,</p>
+<h1 class="text-lg font-bold leading-tight">Alex 👋</h1>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="size-10 rounded-full flex items-center justify-center bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto hide-scrollbar pb-24 px-6 space-y-6">
+<section class="mt-2">
+<div class="rounded-xl p-5 bg-gradient-to-br from-primary to-primary/80 text-white shadow-lg shadow-primary/20">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-primary-100/80 text-sm font-medium">San Francisco, CA</p>
+<h2 class="text-3xl font-bold">72°F</h2>
+<p class="text-sm opacity-90">Mostly Sunny</p>
+</div>
+<span class="material-symbols-outlined text-5xl text-secondary">wb_sunny</span>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-white/10 overflow-x-auto hide-scrollbar gap-4">
+<div class="flex flex-col items-center gap-1 min-w-[40px]">
+<span class="text-[10px] uppercase font-bold opacity-70">9AM</span>
+<span class="material-symbols-outlined text-lg">sunny</span>
+<span class="text-xs font-bold">70°</span>
+</div>
+<div class="flex flex-col items-center gap-1 min-w-[40px]">
+<span class="text-[10px] uppercase font-bold opacity-70">10AM</span>
+<span class="material-symbols-outlined text-lg">sunny</span>
+<span class="text-xs font-bold">71°</span>
+</div>
+<div class="flex flex-col items-center gap-1 min-w-[40px]">
+<span class="text-[10px] uppercase font-bold opacity-70">11AM</span>
+<span class="material-symbols-outlined text-lg">sunny</span>
+<span class="text-xs font-bold">72°</span>
+</div>
+<div class="flex flex-col items-center gap-1 min-w-[40px]">
+<span class="text-[10px] uppercase font-bold opacity-70">12PM</span>
+<span class="material-symbols-outlined text-lg">partly_cloudy_day</span>
+<span class="text-xs font-bold">74°</span>
+</div>
+<div class="flex flex-col items-center gap-1 min-w-[40px]">
+<span class="text-[10px] uppercase font-bold opacity-70">1PM</span>
+<span class="material-symbols-outlined text-lg">sunny</span>
+<span class="text-xs font-bold">75°</span>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">Weekly Schedule</h3>
+<button class="text-primary text-xs font-bold">View Calendar</button>
+</div>
+<div class="flex justify-between bg-slate-100/50 dark:bg-slate-800/50 p-1.5 rounded-xl border border-slate-200 dark:border-slate-700">
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg bg-primary text-white shadow-md">
+<span class="text-[10px] font-bold uppercase">Mon</span>
+<span class="text-sm font-bold">10</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg text-slate-500 dark:text-slate-400">
+<span class="text-[10px] font-bold uppercase">Tue</span>
+<span class="text-sm font-bold">11</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg text-slate-500 dark:text-slate-400">
+<span class="text-[10px] font-bold uppercase">Wed</span>
+<span class="text-sm font-bold">12</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg text-slate-500 dark:text-slate-400">
+<span class="text-[10px] font-bold uppercase">Thu</span>
+<span class="text-sm font-bold">13</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg text-slate-500 dark:text-slate-400">
+<span class="text-[10px] font-bold uppercase">Fri</span>
+<span class="text-sm font-bold">14</span>
+</button>
+<button class="flex flex-col items-center justify-center w-11 py-2 rounded-lg text-slate-500 dark:text-slate-400">
+<span class="text-[10px] font-bold uppercase">Sat</span>
+<span class="text-sm font-bold">15</span>
+</button>
+</div>
+</section>
+<section>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="flex flex-col items-center gap-1 w-12 pt-1">
+<span class="text-xs font-bold text-slate-400">10:00</span>
+<div class="w-px h-full bg-slate-200 dark:bg-slate-700 min-h-[40px]"></div>
+</div>
+<div class="flex-1 bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<h4 class="font-bold text-sm">Team Weekly Sync</h4>
+<p class="text-xs text-slate-500 mb-2">Design Room • Zoom</p>
+<div class="flex -space-x-2">
+<img class="size-6 rounded-full border-2 border-white dark:border-slate-800" data-alt="Avatar of Sarah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8SSCVgklxV8-PT4hd1BCoqohnfu5affwBknoUtkpj3bYw7fHDIT2SH61WP5Z3oer7wVCIzzMb1OMYKOtm93zoEFaCTv5qC4QPiEUQESZqAknk3Yuq_Emb_x8wYdue2ziSCL-zZmKA8DMhJIcqPKvbP1oTXaWEN5rfugCNrYXskH7T_lkzrkQNxW_LzGCd_wEDhS-R6-iGvK_1FAe7b0pVYMYZEGWi4aUNDvRuKOHUfYEvfQDFnVLX8qRF1-roAbRuTORtHr30dlQ"/>
+<img class="size-6 rounded-full border-2 border-white dark:border-slate-800" data-alt="Avatar of Mike" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiFL2aKOGgqbw9LGBpt981GSu6euD-tpBESqbdn6V3fnvqvr0ehraTHDHZPiDolrGX75Vyy9HE34zcQUBq_qIlllQqC3xbKC8cdngGbAxCzh30YRPlZwIlN6kU8Sp-CPXKioprv1Sm3bHX1DBTKLHGWyFun-i-enxv1ktdhVPNCkp3F3-FalfFMBGQIJZEWipP86WowdY6JsAlBBNJgAoY0D1iYmq61aKFzGNQROUg5rodwlod--7VVgOqLV33AeaSsst6CI_hLP8"/>
+<div class="size-6 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-[8px] font-bold">+2</div>
+</div>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex flex-col items-center gap-1 w-12 pt-1">
+<span class="text-xs font-bold text-primary">16:00</span>
+<div class="w-px h-full bg-slate-200 dark:bg-slate-700 min-h-[40px]"></div>
+</div>
+<div class="flex-1 bg-secondary/10 dark:bg-secondary/5 p-4 rounded-xl border border-secondary/20 shadow-sm relative overflow-hidden">
+<div class="absolute right-0 top-0 h-full w-1 bg-secondary"></div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-sm">Daily Outdoor Run</h4>
+<p class="text-xs text-slate-500">Golden Gate Park</p>
+</div>
+<div class="flex items-center gap-1 px-2 py-1 rounded-full bg-secondary text-primary text-[10px] font-bold">
+<span class="material-symbols-outlined text-xs">auto_awesome</span>
+                                    Perfect for Outdoors
+                                </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center justify-between mb-3">
+<h3 class="font-bold text-slate-800 dark:text-slate-200">Tasks for Today</h3>
+<span class="text-xs font-medium px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500">2 left</span>
+</div>
+<div class="space-y-2">
+<label class="flex items-center gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/30 border border-transparent hover:border-slate-200 cursor-pointer">
+<input checked="" class="size-5 rounded text-primary focus:ring-primary border-slate-300 dark:border-slate-600 dark:bg-slate-700" type="checkbox"/>
+<div class="flex-1">
+<p class="text-sm font-medium line-through text-slate-400">Review project documentation</p>
+</div>
+<span class="text-[10px] font-bold text-slate-400 bg-slate-200 dark:bg-slate-700 px-2 py-0.5 rounded">Low</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/30 border border-transparent hover:border-slate-200 cursor-pointer">
+<input class="size-5 rounded text-primary focus:ring-primary border-slate-300 dark:border-slate-600 dark:bg-slate-700" type="checkbox"/>
+<div class="flex-1">
+<p class="text-sm font-medium">Prepare presentation deck</p>
+</div>
+<span class="text-[10px] font-bold text-red-600 bg-red-100 dark:bg-red-900/30 px-2 py-0.5 rounded">High</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800/30 border border-transparent hover:border-slate-200 cursor-pointer">
+<input class="size-5 rounded text-primary focus:ring-primary border-slate-300 dark:border-slate-600 dark:bg-slate-700" type="checkbox"/>
+<div class="flex-1">
+<p class="text-sm font-medium">Grocery shopping</p>
+</div>
+<span class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">Medium</span>
+</label>
+</div>
+</section>
+</main>
+<button class="fixed bottom-24 right-6 size-14 rounded-full bg-primary text-white shadow-xl shadow-primary/30 flex items-center justify-center hover:scale-105 active:scale-95 transition-transform z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<nav class="absolute bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 px-6 pb-8 pt-3 flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">grid_view</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] font-bold">Events</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">checklist</span>
+<span class="text-[10px] font-bold">Tasks</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+<div class="absolute bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-200 dark:bg-slate-800 rounded-full"></div>
+</div>
+</body></html>
